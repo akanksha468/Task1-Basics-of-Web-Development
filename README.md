@@ -1,5 +1,4 @@
 # Task1-Basics-of-Web-Development
-# Task 1 – Simple Webpage (HTML, CSS, JavaScript)
 
 This project is part of my 45-Day Web Development Internship.
 
